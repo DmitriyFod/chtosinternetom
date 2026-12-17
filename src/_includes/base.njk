@@ -6,7 +6,7 @@
 <title>{{ metaTitle or title }}{% if page.url != "/" %} — {{ site.name }}{% endif %}</title>
 <meta name="description" content="{{ description }}">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
-<meta name="theme-color" content="#f7f7f5">
+<meta name="theme-color" content="#16181d">
 <meta property="og:type" content="{{ 'article' if slug else 'website' }}">
 <meta property="og:title" content="{{ metaTitle or title }}">
 <meta property="og:description" content="{{ description }}">
@@ -15,6 +15,9 @@
 {% if image %}<meta property="og:image" content="{{ site.url }}{{ image }}">{% endif %}
 <link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="/feed.xml">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Unbounded:wght@500;700&display=swap">
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>

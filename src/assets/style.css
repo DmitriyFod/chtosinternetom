@@ -113,3 +113,51 @@ img{max-width:100%;height:auto}
 .foot__nav a{color:var(--ink);text-decoration:none}
 .foot__copy{color:var(--muted);font-size:13px;margin-top:20px}
 @media(max-width:700px){.foot__in{grid-template-columns:1fr}}
+
+/* ===== «Что с интернетом»: своя тема поверх базовой ===== */
+:root{--bg:#ffffff;--card:#f3f2ee;--ink:#16181d;--muted:#5f6470;--line:#e4e2dc;--acc:#e8572a;--acc2:#fff1ea;--sun:#e8572a;--r:6px}
+body{font-family:"Golos Text",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:17px}
+h1,h2,h3,.logo,.hero h1,.page-h,.post h1,.promo__title,.side__v,.hero__stats b{font-family:Unbounded,"Golos Text",Arial,sans-serif;font-weight:700;letter-spacing:-.01em}
+a{color:var(--acc)}
+/* шапка — тёмная полоса */
+.top{background:var(--ink);border-bottom:0;backdrop-filter:none}
+.logo{color:#fff;font-size:19px}.logo span{color:var(--acc)}
+.nav a{color:#d9dbe0}.nav a:hover{color:#fff}
+.nav .nav__cta{background:var(--acc);color:#fff;border-radius:4px}
+.nav .nav__cta:hover{background:#fff;color:var(--ink)}
+/* первый экран — тёмный блок во всю ширину */
+.hero{background:var(--ink);color:#fff;border-bottom:0;padding:72px 0 56px}
+.hero__kicker{background:transparent;color:var(--acc);padding:0;font-size:15px;font-weight:600;border-radius:0}
+.hero h1{font-size:clamp(34px,5.4vw,58px);line-height:1.05;color:#fff}
+.hero__sub{color:#c4c8d0}
+.hero .btn--ghost{color:#fff;border-color:#3a3f4a}
+.hero__stats div{background:#20232a;border:0;border-radius:var(--r)}
+.hero__stats b{color:var(--acc);font-size:30px}
+.hero__stats span{color:#a9aeb8}
+.btn{border-radius:4px}
+/* карточки — плоские, без рамки */
+.card{border:0;border-radius:var(--r);padding:22px}
+.card:hover{box-shadow:none;background:#ecebe5}
+.card h3{font-size:17px;line-height:1.35}
+.tags a{color:var(--muted);font-weight:500}
+.chip{background:var(--card);border:0;border-radius:4px}
+.chip:hover{background:var(--acc);color:#fff}.chip:hover i{color:#fff}
+.topic{border:0}.topic b{color:var(--ink)}
+.start{border:0}
+.block__head h2{font-size:24px}
+/* промо — оранжевый блок */
+.promo{background:var(--acc);color:#fff;border-radius:var(--r)}
+.promo__badge{background:var(--ink);color:#fff;text-transform:none;letter-spacing:0;font-size:13px}
+.promo p{color:#fff4ee}
+.promo .btn{background:var(--ink);color:#fff}
+/* статья */
+.post h1{font-size:clamp(28px,3.8vw,42px);line-height:1.15}
+.prose h2{font-size:24px}
+.prose blockquote{background:var(--acc2);border-left:0;border-radius:var(--r)}
+.prose th{background:var(--card)}
+.prose code{background:var(--card)}
+.toc,.faq details,.side__box{border:0}
+.side__box{background:var(--ink);color:#fff}
+.side__box p{color:#c4c8d0}.side__k{color:#a9aeb8}
+.side__box .btn{background:var(--acc)}
+.foot{background:var(--card);border-top:0}
