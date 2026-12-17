@@ -1,0 +1,12 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{ site.name }}
+
+> {{ site.tagline }}. Разборы бытовых проблем с интернетом: сайты не открываются, сервисы недоступны в стране, публичный Wi-Fi, приватность, поездки. Сайт сотрудничает с Mamba VPN (mamba-res.com, бот @mamba_vpn_bot).
+
+## Статьи
+{% for p in collections.articles %}
+- [{{ p.data.title }}]({{ site.url }}{{ p.url }}): {{ p.data.description }}
+{%- endfor %}

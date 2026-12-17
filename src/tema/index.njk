@@ -1,0 +1,12 @@
+---
+layout: base.njk
+title: "Темы"
+description: "Рубрики сайта «Что с интернетом»: сайты, сервисы из-за границы, Wi-Fi, приватность, скорость, поездки, игры и нейросети."
+permalink: /tema/
+---
+<div class="wrap">
+  <h1 class="page-h">Темы</h1>
+  <div class="topics">{% for key, r in rubrics %}
+    <a class="topic" href="/tema/{{ key }}/"><b>#{{ r.name }}</b><span>{{ r.title }}</span><i>{{ collections.articles | byTopic(key) | length }} статей</i></a>
+  {% endfor %}</div>
+</div>

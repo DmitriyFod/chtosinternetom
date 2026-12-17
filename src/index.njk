@@ -1,0 +1,40 @@
+---
+layout: base.njk
+title: "Что с интернетом — почему не открывается и что делать"
+description: "Сайт не открывается, сервис пишет «недоступно в вашей стране», тормозит видео или опасен Wi-Fi в кафе? Разбираем причины и решения простыми словами."
+---
+<section class="hero">
+  <div class="wrap hero__in">
+    <div>
+      <p class="hero__kicker">разборы проблем · 2026</p>
+      <h1>Что-то не открывается?</h1>
+      <p class="hero__sub">Сайты, приложения, видео, Wi-Fi и сервисы из-за границы. Находим причину и объясняем, что делать, без сложных слов.</p>
+      <div class="hero__btns"><a class="btn btn--big" href="/stati/">Читать статьи</a><a class="btn btn--ghost" href="/sajt-ne-otkryvaetsya/">Сайт не открывается →</a></div>
+    </div>
+    <div class="hero__stats">
+      <div><b>{{ collections.articles.length }}</b><span>статей</span></div>
+      <div><b>{{ rubrics | dictsort | length }}</b><span>тем</span></div>
+      <div><b>{{ collections.articles | totalMinutes }}</b><span>минут чтения</span></div>
+    </div>
+  </div>
+</section>
+<div class="wrap">
+  <section class="block">
+    <div class="block__head"><h2>Свежее</h2><a href="/stati/">Все статьи →</a></div>
+    <div class="cards">{% for item in collections.articles | head(9) %}{% include "card.njk" %}{% endfor %}</div>
+  </section>
+  <section class="block">
+    <div class="block__head"><h2>Темы</h2><a href="/tema/">Все темы →</a></div>
+    <div class="chips">{% for key, r in rubrics %}<a class="chip" href="/tema/{{ key }}/">#{{ r.name }} <i>{{ collections.articles | byTopic(key) | length }}</i></a>{% endfor %}</div>
+  </section>
+  {% include "promo.njk" %}
+  <section class="block">
+    <div class="block__head"><h2>С чего начать</h2></div>
+    <ol class="start">
+      <li><a href="/sajt-ne-otkryvaetsya/">Сайт не открывается: что проверить</a></li>
+      <li><a href="/nedostupno-v-strane/">«Недоступно в вашей стране»: что это значит</a></li>
+      <li><a href="/rossijskie-sajty/">Российские сайты не открываются за границей</a></li>
+      <li><a href="/publichnyj-wifi/">Безопасно ли подключаться к публичному Wi-Fi</a></li>
+    </ol>
+  </section>
+</div>

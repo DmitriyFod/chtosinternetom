@@ -1,0 +1,9 @@
+---
+layout: base.njk
+title: "Все статьи"
+description: "Все статьи сайта «Что с интернетом»: сайты не открываются, сервисы недоступны в стране, публичный Wi-Fi, приватность, поездки."
+---
+<div class="wrap">
+  <h1 class="page-h">Все статьи</h1>
+  <div class="cards">{% for item in collections.articles %}{% include "card.njk" %}{% endfor %}</div>
+</div>
