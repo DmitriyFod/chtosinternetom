@@ -161,3 +161,27 @@ a{color:var(--acc)}
 .side__box p{color:#c4c8d0}.side__k{color:#a9aeb8}
 .side__box .btn{background:var(--acc)}
 .foot{background:var(--card);border-top:0}
+
+/* шапка: две строки — логотип и полоса рубрик */
+.top{display:none}
+.hd{background:#fff;border-bottom:1px solid var(--line)}
+.hd__in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.hd__logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.hd__mark{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--acc);color:#fff;font:700 18px/1 Unbounded,Arial,sans-serif}
+.hd__name{display:flex;flex-direction:column;font:700 19px/1.15 Unbounded,"Golos Text",Arial,sans-serif}
+.hd__name small{font:400 13px/1.3 "Golos Text",Arial,sans-serif;color:var(--muted);margin-top:3px}
+.hd__right{display:flex;align-items:center;gap:20px}
+.hd__link{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+.hd__link:hover{color:var(--acc)}
+.hd__cta{border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;border-radius:999px;white-space:nowrap}
+.hd__cta:hover{background:var(--ink);color:#fff}
+.rub{background:var(--ink)}
+.rub__in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.rub__in::-webkit-scrollbar{display:none}
+.rub a{flex:none;color:#d9dbe0;text-decoration:none;font-size:14px;font-weight:500;padding:12px 12px;border-bottom:3px solid transparent}
+.rub a:hover,.rub a[aria-current]{color:#fff;border-bottom-color:var(--acc)}
+@media(max-width:700px){.hd__link{display:none}.hd__name small{display:none}.hd__name{font-size:16px}.hd__mark{width:38px;height:38px;font-size:15px}}
+.hero{padding-top:56px}
+.rub{background:var(--card);border-bottom:1px solid var(--line)}
+.rub a{color:var(--ink)}
+.rub a:hover,.rub a[aria-current]{color:var(--ink);border-bottom-color:var(--acc)}

@@ -21,16 +21,18 @@
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
-<header class="top">
-  <div class="wrap top__in">
-    <a class="logo" href="/">{{ site.logo }}<span>.</span></a>
-    <nav class="nav">
-      <a href="/stati/">Статьи</a>
-      <a href="/tema/">Темы</a>
-      <a href="/o-proekte/">О проекте</a>
-      <a class="nav__cta" href="https://mamba-res.com/trial">{{ site.partner.trialText }}</a>
-    </nav>
+<header class="hd">
+  <div class="wrap hd__in">
+    <a class="hd__logo" href="/"><span class="hd__mark">?!</span><span class="hd__name">Что с интернетом<small>разборы проблем с сетью</small></span></a>
+    <div class="hd__right">
+      <a class="hd__link" href="/stati/">Все статьи</a>
+      <a class="hd__link" href="/o-proekte/">О проекте</a>
+      <a class="hd__cta" href="https://mamba-res.com/trial">{{ site.partner.trialText }}</a>
+    </div>
   </div>
+  <nav class="rub" aria-label="Рубрики">
+    <div class="wrap rub__in">{% for key, r in rubrics %}<a href="/tema/{{ key }}/"{% if page.url == "/tema/" + key + "/" %} aria-current="page"{% endif %}>{{ r.title }}</a>{% endfor %}</div>
+  </nav>
 </header>
 <main>
 {{ content | safe }}
