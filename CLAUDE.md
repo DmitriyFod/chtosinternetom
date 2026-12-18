@@ -26,7 +26,7 @@ faq:                             # необязательно, попадает 
 ## Разделы H2 (из них строится оглавление)
 ```
 
-Темы: sajty, region, zagranica, wifi, privatnost, akkaunty, skorost, poezdki, igry, nejroseti.
+Темы: sboi, mobilnyj, doma, sajty, region, zagranica, wifi, privatnost, akkaunty, skorost, poezdki, igry, nejroseti, vpn.
 
 Сайт — по косвенным запросам: в запросе VPN не назван. Сначала решаем проблему читателя (техпричины, настройки), VPN — одно из решений, только для легальных сценариев: защита в публичном Wi-Fi, приватность, сервисы, которые сами ограничили регион, российские сервисы из-за границы. Не писать про сервисы, заблокированные РКН (YouTube, Instagram, Discord, звонки WhatsApp/Telegram, Roblox и т.п.).
 

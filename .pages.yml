@@ -46,6 +46,9 @@ content:
         options:
           multiple: true
           values:
+            - { value: sboi, label: Сбои сегодня }
+            - { value: mobilnyj, label: Мобильный интернет }
+            - { value: doma, label: Домашний интернет }
             - { value: sajty, label: Сайт не открывается }
             - { value: region, label: Недоступно в стране }
             - { value: zagranica, label: Из-за границы }
@@ -56,6 +59,7 @@ content:
             - { value: poezdki, label: Поездки }
             - { value: igry, label: Игры }
             - { value: nejroseti, label: Нейросети }
+            - { value: vpn, label: Что с VPN }
       - name: keyword
         label: Основной запрос
         type: string
